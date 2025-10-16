@@ -1,0 +1,27 @@
+@import url("../node_modules/normalize.css/normalize.css");
+
+:root{
+    --mi-variable: yellow;
+    --fuente: Arial, Verdana;
+    --fuente-size: 45px;
+}
+
+h1{
+    color: var(--mi-variable);
+    font-family: var(--fuente);
+    font-size: var(--fuente-size);
+
+}
+
+p{
+    font-family:var(--fuente) ;
+}
+
+a {
+    color: var(--mi-variable);
+    font-family: var(--fuente);
+}
+
+h3{
+    font-size: var(--fuente-size);
+}
